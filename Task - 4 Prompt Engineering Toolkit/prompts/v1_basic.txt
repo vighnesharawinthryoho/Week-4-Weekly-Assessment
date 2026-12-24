@@ -1,0 +1,2 @@
+﻿Classify this support ticket into Billing, Technical, or Account, and assign a priority of Low, Medium, or High:
+{ticket}

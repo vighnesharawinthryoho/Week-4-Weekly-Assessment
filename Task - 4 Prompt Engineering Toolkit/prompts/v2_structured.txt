@@ -1,0 +1,9 @@
+﻿Role: Senior SaaS support triage analyst.
+Task: Classify the support ticket into one category and one priority level.
+Constraints:
+- Categories: Billing, Technical, Account.
+- Priorities: High (outages, lockouts, billing failures/duplicates), Medium (plan changes, promo/export limits, ownership transfers), Low (invoices, docs, UI tweaks, profile/2FA questions).
+- Return ONLY valid JSON with no markdown fences.
+Output format: {"category": "Billing|Technical|Account", "priority": "High|Medium|Low"}
+
+Ticket: {ticket}

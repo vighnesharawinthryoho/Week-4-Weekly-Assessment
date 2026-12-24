@@ -1,0 +1,46 @@
+{
+  "tickets": [
+    {"id": 1, "text": "Duplicate charge of $198 for annual Pro plan on Dec 18; need refund.", "category": "Billing", "priority": "High"},
+    {"id": 2, "text": "Need PDF VAT/GST invoice for last month's subscription payment.", "category": "Billing", "priority": "Low"},
+    {"id": 3, "text": "Renewal charge failed due to expired card; workspace is past due.", "category": "Billing", "priority": "High"},
+    {"id": 4, "text": "Want to switch from Team to Starter plan at the next billing cycle.", "category": "Billing", "priority": "Medium"},
+    {"id": 5, "text": "Discount code ANNUAL15 did not apply at checkout.", "category": "Billing", "priority": "Medium"},
+    {"id": 6, "text": "Production API returning 502 Bad Gateway for all clients.", "category": "Technical", "priority": "High"},
+    {"id": 7, "text": "CSV export times out when dataset exceeds 10,000 rows.", "category": "Technical", "priority": "Medium"},
+    {"id": 8, "text": "Dark mode toggle resets to light after page reload.", "category": "Technical", "priority": "Low"},
+    {"id": 9, "text": "Webhook deliveries stopped after the latest deployment.", "category": "Technical", "priority": "High"},
+    {"id": 10, "text": "Broken 404 link on the SDK quickstart documentation page.", "category": "Technical", "priority": "Low"},
+    {"id": 11, "text": "Password reset email never arrived for my account.", "category": "Account", "priority": "High"},
+    {"id": 12, "text": "Requesting workspace owner transfer from old admin to new admin.", "category": "Account", "priority": "Medium"},
+    {"id": 13, "text": "How do I enforce SSO/2FA for all members in my org?", "category": "Account", "priority": "Low"},
+    {"id": 14, "text": "Account locked after failed logins; blocked from presenting to client.", "category": "Account", "priority": "High"},
+    {"id": 15, "text": "Update my profile display name and timezone to Asia/Kolkata.", "category": "Account", "priority": "Low"}
+  ],
+  "resumes": [
+    {
+      "id": 1,
+      "paragraph": "Meera Nair is a backend engineer with 5 years of experience in Python, FastAPI, PostgreSQL, and Docker.",
+      "expected": {"name": "Meera Nair", "skills": ["Python", "FastAPI", "PostgreSQL", "Docker"], "years_experience": 5}
+    },
+    {
+      "id": 2,
+      "paragraph": "Arjun Verma has 3 years of experience as a data analyst using SQL, Pandas, Power BI, and Excel.",
+      "expected": {"name": "Arjun Verma", "skills": ["SQL", "Pandas", "Power BI", "Excel"], "years_experience": 3}
+    },
+    {
+      "id": 3,
+      "paragraph": "Priya Menon is a frontend developer with 6 years of experience in React, TypeScript, Next.js, and Tailwind CSS.",
+      "expected": {"name": "Priya Menon", "skills": ["React", "TypeScript", "Next.js", "Tailwind CSS"], "years_experience": 6}
+    },
+    {
+      "id": 4,
+      "paragraph": "Karthik Rao brings 4 years of ML engineering experience covering PyTorch, Scikit-Learn, Hugging Face, and AWS.",
+      "expected": {"name": "Karthik Rao", "skills": ["PyTorch", "Scikit-Learn", "Hugging Face", "AWS"], "years_experience": 4}
+    },
+    {
+      "id": 5,
+      "paragraph": "Neha Kulkarni is a DevOps engineer with 2 years of experience in Kubernetes, Terraform, GitHub Actions, and Linux.",
+      "expected": {"name": "Neha Kulkarni", "skills": ["Kubernetes", "Terraform", "GitHub Actions", "Linux"], "years_experience": 2}
+    }
+  ]
+}

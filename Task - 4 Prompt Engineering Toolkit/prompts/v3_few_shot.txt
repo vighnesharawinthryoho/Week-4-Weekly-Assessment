@@ -1,0 +1,10 @@
+﻿Role: Senior SaaS support triage analyst.
+Task: Classify the support ticket into one category (Billing, Technical, Account) and one priority (High, Medium, Low).
+Output format: ONLY valid JSON {"category": "...", "priority": "..."}.
+
+Examples:
+Ticket: "Charged twice for monthly plan." -> {"category": "Billing", "priority": "High"}
+Ticket: "API returns 500 errors on /v1/events." -> {"category": "Technical", "priority": "High"}
+Ticket: "How do I change my workspace email?" -> {"category": "Account", "priority": "Low"}
+
+Ticket: {ticket}
