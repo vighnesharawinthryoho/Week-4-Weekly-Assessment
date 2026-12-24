@@ -1,0 +1,24 @@
+=== Classification Accuracy (temp=0) ===
+v1: 11/15 (73.3%)
+v2: 15/15 (100.0%)
+v3: 13/15 (86.7%)
+
+=== Chain-of-Thought (5 Word Problems) ===
+Q1: no_cot=True | cot=True
+Q2: no_cot=True | cot=True
+Q3: no_cot=True | cot=True
+Q4: no_cot=True | cot=True
+Q5: no_cot=True | cot=True
+
+=== Sampling Experiments (5 runs each) ===
+temp=0.0: 1/5 unique
+temp=0.7: 1/5 unique
+temp=1.2: 1/5 unique
+top_p=0.3 (temp=0.9): 1/5 unique
+top_p=0.95 (temp=0.9): 1/5 unique
+
+=== Resume Extraction (Plain vs JSON Mode + Pydantic) ===
+[503] Transient error; sleeping 10s (attempt 1/6)...
+Plain invalid: 0/5 | JSON mode invalid: 0/5
+
+Saved Task - 4 Prompt Engineering Toolkit\task4_results.json
